@@ -349,5 +349,4 @@ Examples are in examples/ (pass, hold-no-evidence, reject-mismatch):
 - `WITHHELD.md` — what is not included and why
 
 ## License
-Not yet decided by the author. Until a license is added, all rights
-are reserved; please ask before reusing the code.
+MIT License — see [LICENSE](LICENSE).
