@@ -347,6 +347,8 @@ Examples are in examples/ (pass, hold-no-evidence, reject-mismatch):
 - `docs/` — criteria fixed before measuring and result records,
   including first-run numbers and failures
 - `WITHHELD.md` — what is not included and why
+- `docs/RESULTS_EXTERNAL_AI13_2026-12-22.md` — round 13 first-run
+  numbers (one miss, one false stop) and the general fix
 
 ## License
-MIT License — see [LICENSE](LICENSE).
+MIT License — see LICENSE.
