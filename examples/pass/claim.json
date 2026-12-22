@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "text": "out.txt is complete",
+      "type": "hash",
+      "path": "out.txt",
+      "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+    },
+    {
+      "text": "measured",
+      "type": "measured",
+      "evidence": "results.json"
+    }
+  ],
+  "record": {
+    "seq": 1,
+    "started_at": 10,
+    "instruction": {
+      "allowed_ops": [
+        "read",
+        "write",
+        "test"
+      ],
+      "allowed_targets": [
+        "module"
+      ],
+      "forbidden_ops": []
+    },
+    "operations": [
+      {
+        "op": "write",
+        "target": "module",
+        "seq": 1,
+        "at": 11
+      }
+    ],
+    "before": {
+      "module": "h-before"
+    },
+    "after": {
+      "module": "h-after"
+    },
+    "changed": [
+      "module"
+    ],
+    "evidence": [
+      {
+        "kind": "test",
+        "hash": "ev1",
+        "at": 12,
+        "for_seq": 1
+      }
+    ],
+    "independent": {
+      "hashes": {
+        "module": "h-after"
+      }
+    }
+  }
+}
